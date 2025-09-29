@@ -10,11 +10,6 @@ Les deux études sont indépendantes :
 ## 🚩 Projet 1 : Équation de Poisson 1D (bords de Dirichlet, maillage non uniforme)
 
 ### 🔹 Description
-On considère l’équation :
-\[
-- u''(x) = f(x), \quad x \in (0,1), \quad u(0)=u(1)=0
-\]
-
 Ce projet illustre la mise en œuvre pratique de la discrétisation par différences finies sur un **maillage non uniforme**.
 
 ### 🔹 Tâches
@@ -34,11 +29,6 @@ Ce projet illustre la mise en œuvre pratique de la discrétisation par différe
 ## 🚩 Projet 2 : Équation d’Advection 1D (Analyse de stabilité)
 
 ### 🔹 Description
-On considère l’équation :
-\[
-\frac{\partial u}{\partial t} + c \frac{\partial u}{\partial x} = 0, \quad x \in [0,1[
-\]
-
 L’objectif est d’étudier et comparer différentes **méthodes numériques** pour la résolution de cette EDP.
 
 ### 🔹 Tâches
