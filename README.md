@@ -1,4 +1,4 @@
-# 📘 Projets de Calcul Numérique
+# 📘 Projets de Calcul et Simulation Numérique
 
 Ce dépôt contient deux projets illustrant la résolution numérique d’**équations aux dérivées partielles (EDP) en 1D** à l’aide des **différences finies**.  
 Les deux études sont indépendantes :  
