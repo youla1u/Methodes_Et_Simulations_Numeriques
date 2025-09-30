@@ -1,4 +1,4 @@
-# 📘 Projets de Calcul et Simulation Numérique
+# Projets de Calcul et Simulation Numérique
 
 Ce dépôt contient deux projets illustrant la résolution numérique d’**équations aux dérivées partielles (EDP) en 1D** à l’aide des **différences finies**.  
 Les deux études sont indépendantes :  
@@ -7,7 +7,7 @@ Les deux études sont indépendantes :
 
 ---
 
-## 🚩 Projet 1 : Équation de Poisson 1D (bords de Dirichlet, maillage non uniforme)
+##  Projet 1 : Équation de Poisson 1D (bords de Dirichlet, maillage non uniforme)
 
 ### 🔹 Description
 Ce projet illustre la mise en œuvre pratique de la discrétisation par différences finies sur un **maillage non uniforme**.
@@ -26,7 +26,7 @@ Ce projet illustre la mise en œuvre pratique de la discrétisation par différe
 
 ---
 
-## 🚩 Projet 2 : Équation d’Advection 1D (Analyse de stabilité)
+## Projet 2 : Équation d’Advection 1D (Analyse de stabilité)
 
 ### 🔹 Description
 L’objectif est d’étudier et comparer différentes **méthodes numériques** pour la résolution de cette EDP.
